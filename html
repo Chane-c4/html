@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head> 
+  <script src="script.js"></script>
+  <title>BREAKING NEWS!!</title>
+</head>
+<body> 
+  <h2 class= "ou" > Attention trop d'arabes en France </h2>
+  <p class= "serif" > c'est pas l'algerie qui a perdu la can c'est la can qui a perdu l'algerie </p>
+  <br> <button> <a href="https://google.fr" target= blank> c'est vr</a> </button>
+  <button onclick= "hey('demo')" > trop de dz </button>
+  <button> on les vires </button>
+  <button onmouseover= "hey('salut')" ; onmouseout= "lili()"> on accepte </button>
+  <ol> 
+    <li id= "demo">le monde est mechant </li>
+    <li id= "salut"> viva l'algerie </li>
+  </ol>
+  <p class= "tu" > moi je demande a refaire le match </p>
+   <button> oui </button>
+  <button> non </button><br>
+  <a href="../index.html">Retour vers l'index</a> <br>
+  <a href="https://share.google/qhwmroZhRXisv45v6">voir le plus beau drapeau du monde </a><br>
+  <img src="https://i.pinimg.com/736x/27/7d/9c/277d9cc070819a3164e9e2d3926cdd6e.jpg" width="200" />
+</body>
+</html>
+.ou {
+  color : navy;
+  text-align: center;
+  font-style : italic;
+}
+body {
+  background-color : lightpink;
+  margin-left: 20px;
+  background-image: url("https://i.pinimg.com/736x/27/7d/9c/277d9cc070819a3164e9e2d3926cdd6e.jpg");
+  background-repeat: no-repeat;
+  background-position: right top;
+  font-size: 40px; 
+}
+button {
+  text-align: center;
+  font-size: 30px; 
+  margin : 0 15px 0 15px;
+  width : 100px;
+  height: 100px;
+  background-color: red;
+  border: solid 5px dimGray;
+  border-radius: 10px;
+}
+.serif {
+  font-size: 66px; 
+  color: red;
+}
+.tu {
+  text-decoration-line: underline;
+  text-decoration-color: green;
+}
+img {
+  border-radius: 0 20px 0 20px;
+  width: 175px;
+  height: 175px;
+}
+function hey(id){
+  if(id=="demo") document.getElementById(id).innerHTML = 'Bonjour le monde !';
+  if(id=="salut") { 
+    document.getElementById(id).innerHTML = 'pas bonjour !';
+    document.getElementById(id).style.color = "red";
+  }
+}
+function lili(){
+  document.getElementById('salut').innerHTML = 'Bonjour !';
+  document.getElementById("salut").style.color = "blue";
+}
+
